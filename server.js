@@ -1,0 +1,20 @@
+const express = require('express')
+const {logger} = require('./middleware/logEvents')
+const app = express();
+const path = require('path');
+const cors = require('cors')
+const PORT = process.env.PORT || 3500;
+
+// custom middleware logger
+app.use(logger)
+app.use(cors())
+app.use(express.static(path.join(__dirname, '/public')));
+app.use('/' ,require('./routes/root'))
+app.use('/employees', require('./routes/api/employees'))
+
+app.get('/*',(req,res)=>{
+    res.status(404).sendFile(path.join(__dirname,'views','404.html'))
+})
+
+
+app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
