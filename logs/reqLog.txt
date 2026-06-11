@@ -38,3 +38,6 @@
 20260611	19:18:17	aff1d546-8424-4981-89e6-c37d66feb611	GET	undefined	/favicon.ico
 20260611	19:28:09	5399d489-4345-4ccd-8405-5aa2815b76ec	POST	undefined	/register
 20260611	19:30:18	50c961f7-d80c-48f8-8d05-05b7702f9604	POST	undefined	/register
+20260611	19:46:31	ddf7b177-6f9c-48a8-add4-ffb1784caf67	POST	undefined	/auth
+20260611	19:46:50	57132c73-b3de-4877-96cd-8235338acc54	POST	undefined	/auth
+20260611	19:47:30	7e9e7f58-759b-4a63-b08d-b2090b43d6e6	POST	undefined	/register
