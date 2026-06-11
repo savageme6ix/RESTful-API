@@ -3,7 +3,7 @@ const userDb = {
     setUsers: function (data) {this.users = data}
 }
 
-const bycrypt = require('bycrypt');
+const bycrypt = require('bcrypt');
 
 const handleLogin = async(req,res)=>{
      const{user,pwd} = req.body;
