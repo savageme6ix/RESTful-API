@@ -33,3 +33,7 @@
 20260610	13:32:32	d09276d6-aa11-473f-beb1-6d5f1c45556a	POST	undefined	/employees
 20260610	13:33:26	d547d615-9bb5-4c31-bdc8-78e1410cc69b	POST	undefined	/employees
 20260610	13:33:31	a6a9c9a3-e732-4204-b6ca-a8803af21725	POST	undefined	/employees
+20260611	19:18:17	1d485898-bfba-4522-8572-0ff0df912d69	GET	undefined	/
+20260611	19:18:17	2288a575-2506-4f81-b571-7ea94b685035	GET	undefined	/css/style.css
+20260611	19:18:17	aff1d546-8424-4981-89e6-c37d66feb611	GET	undefined	/favicon.ico
+20260611	19:28:09	5399d489-4345-4ccd-8405-5aa2815b76ec	POST	undefined	/register

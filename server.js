@@ -8,6 +8,7 @@ const PORT = process.env.PORT || 3500;
 // custom middleware logger
 app.use(logger)
 app.use(cors())
+app.use(express.json());
 app.use(express.static(path.join(__dirname, '/public')));
 app.use('/' ,require('./routes/root'))
 app.use('/register' ,require('./routes/register'));
