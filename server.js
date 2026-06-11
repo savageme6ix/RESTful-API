@@ -10,7 +10,8 @@ app.use(logger)
 app.use(cors())
 app.use(express.static(path.join(__dirname, '/public')));
 app.use('/' ,require('./routes/root'))
-app.use('/employees', require('./routes/api/employees'))
+app.use('/register' ,require('./routes/register'));
+app.use('/employees', require('./routes/api/employees'));
 
 app.get('/*',(req,res)=>{
     res.status(404).sendFile(path.join(__dirname,'views','404.html'))
