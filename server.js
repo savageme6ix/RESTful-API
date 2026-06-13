@@ -4,12 +4,14 @@ const app = express();
 const path = require('path');
 const cors = require('cors')
 const verifyJWT = require('./middleware/verifyJWT');
+const cookieParser = require('cookie-parser')
 const PORT = process.env.PORT || 3500;
 
 // custom middleware logger
 app.use(logger)
 app.use(cors())
 app.use(express.json());
+app.use(cookieParser());
 app.use(express.static(path.join(__dirname, '/public')));
 app.use('/' ,require('./routes/root'))
 app.use('/register' ,require('./routes/register'));
