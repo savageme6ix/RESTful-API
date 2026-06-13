@@ -30,7 +30,7 @@ const handleLogin = async(req,res)=>{
             {expiresIn: '1d'}
         );
             // Saving refresh Token with current user
-        const otherUsers = userDb.filter(person => person.username !== foundUser.username);
+        const otherUsers = userDb.users.filter(person => person.username !== foundUser.username);
         const currentUser = {...foundUser,refreshToken}
         userDb.setUsers([...otherUsers,currentUser]);
         await fsPromises.writeFile(
