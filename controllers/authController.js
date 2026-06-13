@@ -29,8 +29,17 @@ const handleLogin = async(req,res)=>{
             process.env.REFRESH_TOKEN_SECRET,
             {expiresIn: '1d'}
         );
+            // Saving refresh Token with current user
+        const otherUsers = userDb.filter(person => person.username !== foundUser.username);
+        const currentUser = {...foundUser,refreshToken}
+        userDb.setUsers([...otherUsers,currentUser]);
+        await fsPromises.writeFile(
+            path.join(__dirname, "..",'model','users.json'),
+            JSON.stringify(userDb.users)
+        );
         
-        res.json({"success": `user ${user} is logged in`})
+        
+        res.json({accessToken});
     }else{
         res.sendStatus(401);
     }
