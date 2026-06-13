@@ -63,3 +63,8 @@
 20260613	14:10:08	89f09f53-9c09-4668-8c1f-ec13ab6d00b7	GET	undefined	/employees
 20260613	14:13:15	14a99df3-860b-41e0-ac04-b0255a3e0f0e	POST	undefined	/auth
 20260613	14:13:32	b7150a45-0684-40d4-b45f-515b4e537a57	GET	undefined	/employees
+20260613	14:40:47	b1a6228c-32f1-4116-9338-af32fc8020cd	POST	undefined	/auth
+20260613	14:42:54	28964d81-4b22-4b5f-b18e-542330bb83f1	GET	undefined	/refresh
+20260613	14:43:03	f4d4576f-2180-47bf-9a51-cc7c9f645c8b	GET	undefined	/refresh
+20260613	14:43:06	3ad0092b-dd02-4e5a-a5d0-d363722148f8	GET	undefined	/refresh
+20260613	14:43:10	d85604b6-53e8-4d4d-ab26-3a45370688d3	GET	undefined	/refresh
