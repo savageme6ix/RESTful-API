@@ -74,3 +74,5 @@
 20260613	15:11:12	8be604e8-2cb1-4bde-bdf8-a70191f18822	POST	undefined	/auth
 20260613	15:11:49	da1d21af-06a7-42d8-8b15-3f99081c70ef	GET	undefined	/logout
 20260613	15:12:10	1f66db4e-ecb1-432f-bb63-64221374958e	GET	undefined	/refresh
+20260623	12:42:12	f2721069-a313-43ea-87be-62b17c637748	POST	undefined	/register
+20260623	12:43:43	ccf75342-76a4-486c-9f8d-32eb9164f8fd	POST	undefined	/auth
