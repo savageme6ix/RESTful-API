@@ -16,7 +16,7 @@ const handleLogout = async (req,res)=>{
     //is refresh token in db
     const foundUser = userDb.users.find(person => person.refreshToken === refreshToken);
     if(!foundUser) {
-        res.clearCookie('jwt',{httpOnly:true,maxAge: 24*60*60*1000});
+        res.clearCookie('jwt',{httpOnly:true});
         return res.sendStatus(204);
     }
 
