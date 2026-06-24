@@ -23,8 +23,7 @@ const handleNewUser = async (req,res)=>{
         };
         userDb.setUsers([...userDb.users, newUser])
         await fsPromises.writeFile(
-            path.join(__dirname, '..', 'model','users.json'),
-            JSON.stringify(userDb.users)
+            path.join(__dirname, '..', 'model','users.json'),JSON.stringify(userDb.users)
         );
         console.log(userDb.users);
         res.status(201).json({'success': `new user ${user} created`})
