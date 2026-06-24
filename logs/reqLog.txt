@@ -103,3 +103,9 @@
 20260623	14:11:44	af44e3c5-659a-4d71-9d90-5072d4e4c0f2	DELETE	undefined	/employees
 20260623	14:11:49	0375975c-72e1-4954-b284-ad714cf9a90b	POST	undefined	/employees
 20260624	12:32:56	e8c0edae-facd-430c-953c-ffaaed1f33a2	POST	undefined	/register
+20260624	13:42:47	7bba60ef-7211-4088-8f87-cb2ad1bb1f42	POST	undefined	/auth
+20260624	13:44:03	45aa26e7-cf68-4b7d-bdae-82583a113e05	POST	undefined	/auth
+20260624	13:44:24	2b62da4a-0ee2-493c-9d86-448882913f34	DELETE	undefined	/employees
+20260624	13:44:32	c9954787-ecc6-4a03-9d50-e6fdde087338	PUT	undefined	/employees
+20260624	13:44:40	c25c377b-1397-4dcf-ac95-b59c62cd059a	POST	undefined	/employees
+20260624	13:45:23	a65a6a4a-8759-468d-aaba-d753cd9e4e2b	POST	undefined	/employees
