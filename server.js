@@ -7,7 +7,12 @@ const cors = require('cors');
 const verifyJWT = require('./middleware/verifyJWT');
 const cookieParser = require('cookie-parser');
 const mongoose = require('mongoose');
+const connectDb = require('./config/dbConn');
 const PORT = process.env.PORT || 3500;
+
+//Connect to monogDb
+
+connectDb();
 
 // custom middleware logger
 app.use(logger)
@@ -27,5 +32,7 @@ app.get('/*',(req,res)=>{
     res.status(404).sendFile(path.join(__dirname,'views','404.html'))
 })
 
-
-app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
+mongoose.connection.once('open', ()=>{
+    console.log('Connected to MongoDB')
+    app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
+})
