@@ -1,11 +1,12 @@
 require('dotenv').config();
-const express = require('express')
-const {logger} = require('./middleware/logEvents')
+const express = require('express');
+const {logger} = require('./middleware/logEvents');
 const app = express();
 const path = require('path');
-const cors = require('cors')
+const cors = require('cors');
 const verifyJWT = require('./middleware/verifyJWT');
-const cookieParser = require('cookie-parser')
+const cookieParser = require('cookie-parser');
+const mongoose = require('mongoose');
 const PORT = process.env.PORT || 3500;
 
 // custom middleware logger
