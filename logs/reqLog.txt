@@ -109,3 +109,5 @@
 20260624	13:44:32	c9954787-ecc6-4a03-9d50-e6fdde087338	PUT	undefined	/employees
 20260624	13:44:40	c25c377b-1397-4dcf-ac95-b59c62cd059a	POST	undefined	/employees
 20260624	13:45:23	a65a6a4a-8759-468d-aaba-d753cd9e4e2b	POST	undefined	/employees
+20260629	10:29:46	f65b4909-66c6-4e18-a1ad-ab23db796d94	POST	undefined	/register
+20260629	10:30:49	3196c318-e641-4f56-8982-b6892553d68d	POST	undefined	/register
