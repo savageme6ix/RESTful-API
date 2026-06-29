@@ -111,3 +111,16 @@
 20260624	13:45:23	a65a6a4a-8759-468d-aaba-d753cd9e4e2b	POST	undefined	/employees
 20260629	10:29:46	f65b4909-66c6-4e18-a1ad-ab23db796d94	POST	undefined	/register
 20260629	10:30:49	3196c318-e641-4f56-8982-b6892553d68d	POST	undefined	/register
+20260629	12:01:30	634a5083-9a7a-42bd-892a-a036fcaaf1aa	POST	undefined	/register
+20260629	12:02:08	4d901082-a8bb-4e15-bd2e-c8aeff9552f3	POST	undefined	/auth
+20260629	12:03:41	76dbbc70-9add-48a6-93ae-2b7353edfd1d	GET	undefined	/refresh
+20260629	12:04:54	988675a4-4a47-4552-b1d9-81c4865e578e	GET	undefined	/auth
+20260629	12:05:00	52f926ec-f83f-4ec7-828e-7ad3ff5ee2ae	POST	undefined	/auth
+20260629	12:05:15	026960a2-b987-4b5b-b047-a0a7f105cd68	GET	undefined	/refresh
+20260629	12:06:21	900a963b-1f16-44d0-ba72-28c10d6a42e4	POST	undefined	/auth
+20260629	12:06:31	39d0b471-a93c-4bc7-b6ce-1729c17246cb	POST	undefined	/auth
+20260629	12:06:42	b90c027a-f961-45ce-8ea4-bb44ad3748d0	POST	undefined	/auth
+20260629	12:06:53	255ece7b-83a6-46a1-9c29-510f82e345a7	GET	undefined	/refresh
+20260629	12:07:59	2b12d20b-603e-4527-8753-a74a82917f4f	GET	undefined	/refresh
+20260629	12:09:01	f7cf4a81-5a7a-4dea-9620-5659ff3f0653	POST	undefined	/auth
+20260629	12:09:31	38d11d9d-aecd-4207-afeb-38901c2249a1	GET	undefined	/logout
