@@ -20,8 +20,8 @@ const createEmployee = async (req,res)=>{
     try{
         //MongoDb handles unique id automatically
        const newEmployee = await Employee.create({
-            "firstname":req.body.firstname,
-            "lastname": req.body.lastname
+            firstname:req.body.firstname,
+            lastname: req.body.lastname
         })
         res.status(201).json(newEmployee);
     } catch(err){
